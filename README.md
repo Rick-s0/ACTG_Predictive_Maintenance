@@ -1,4 +1,4 @@
-# Self-Healing Machines: Predictive Maintenance for a Connected Fleet
+[# Self-Healing Machines: Predictive Maintenance for a Connected Fleet
 
 An end-to-end predictive maintenance and anomaly detection project built on the **NASA C-MAPSS Turbofan Engine Degradation** benchmark, developed for **Tata Elxsi TELIPORT Season 4 (Case Study 1)**.
 
@@ -113,3 +113,4 @@ In FD002, changing flight conditions cause massive jumps in raw sensor readings 
 * [ ] Integrate **MLflow** for experiment tracking and model versioning.
 * [ ] Build a **Streamlit** monitoring dashboard with a simulated retraining trigger.
 * [ ] Extend multi-regime modeling to **FD003** and **FD004**.
+](https://www.instagram.com/share/GD_f26DPI)
